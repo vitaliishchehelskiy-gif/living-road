@@ -1,0 +1,23 @@
+{
+  "_help": "Put .glb files next to this file and write their names below. Empty file = procedural car. Optional: length (m), rotY (deg), flip (true = turn 180), y (lift, m), paint (list of material names to recolor, or false).",
+  "spark": {
+    "file": ""
+  },
+  "comet": {
+    "file": "e30.glb",
+    "credit": "3D: tedpermana (Sketchfab), CC BY 4.0, изменена",
+    "flip": true
+  },
+  "buran": {
+    "file": ""
+  },
+  "kite": {
+    "file": ""
+  },
+  "shadow": {
+    "file": ""
+  },
+  "bolt": {
+    "file": ""
+  }
+}
